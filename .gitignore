@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Type checking
+.mypy_cache/
+
+# Environments
+.venv/
+.env
+
+# Results (large CSVs — keep .gitkeep, ignore data)
+results/**/*.csv
+results/**/*.json
+!results/**/.gitkeep
+
+# Plots (regenerated from notebooks)
+plots/*.png
+plots/*.pdf
+!plots/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
