@@ -8,6 +8,35 @@ The paper shows that simply repeating the user prompt within a single request im
 
 ---
 
+## The verdict so far
+
+**Repeating the prompt reproduced the paper's effect on one of two standard
+benchmarks.** On Qwen2.5-1.5B:
+
+| Benchmark | Baseline | Best repetition | Delta | McNemar p | Held up? |
+|---|---|---|---|---|---|
+| **ARC-Challenge** | 22% | **44%** (repeat x3) | +22pp | **0.022** | **Yes** |
+| OpenBookQA | 32% | 36% (repeat x2) | +4pp | 0.773 | No |
+| NameIndex | 2.0% | 8.0% (repeat x3) | +6pp | not tested | Directional only |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/results-dark.png">
+  <img alt="Accuracy by prompt variant across three benchmarks. ARC-Challenge rises from 22% to 44%; OpenBookQA is flat." src="docs/assets/results-light.png">
+</picture>
+
+Repeating the prompt doubled ARC-Challenge accuracy for free — no extra output
+tokens, no extra latency. On OpenBookQA the same intervention did nothing
+(p = 0.773), which is the more useful half of the result: the effect is
+task-dependent, not a general free lunch.
+
+**Scope, stated plainly.** These are preliminary numbers: one model
+(Qwen2.5-1.5B) at n = 50 per benchmark. The other eight models in the registry
+are wired up but have not been run. At n = 50 the confidence intervals are wide,
+and the NameIndex gain is directional only — the paper's headline 21% to 97%
+jump is expected to need 7B+, which is the next thing to run.
+
+---
+
 ## Quick Start (Colab)
 
 1. Upload `notebooks/colab_full_run.ipynb` to Google Colab
@@ -138,7 +167,7 @@ BATCH_SIZE = 16                # Auto-detected from GPU, override if needed
 
 ---
 
-## Preliminary Results (Qwen2.5-1.5B, n=50)
+## Full results (Qwen2.5-1.5B, n=50)
 
 ### Standard Benchmarks
 
