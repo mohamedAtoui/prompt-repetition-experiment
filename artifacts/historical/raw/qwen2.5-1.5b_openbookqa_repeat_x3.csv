@@ -1,0 +1,70 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+openbookqa,repeat_x3,0,B,B,1,0.012749030812493345,5," B
+Explain how"
+openbookqa,repeat_x3,1,A,A,1,0.012749030812493345,5," (A)
+
+Q:"
+openbookqa,repeat_x3,2,C,B,0,0.012749030812493345,5, lions (B) humans
+openbookqa,repeat_x3,3,C,A,0,0.012749030812493345,5, The answer is B.
+openbookqa,repeat_x3,4,C,A,0,0.012749030812493345,5, A: A: B
+openbookqa,repeat_x3,5,C,A,0,0.012749030812493345,5," A:
+A:
+A"
+openbookqa,repeat_x3,6,C,A,0,0.012749030812493345,5, an electric car contains a
+openbookqa,repeat_x3,7,B,A,0,0.012749030812493345,5, moons gravity (B)
+openbookqa,repeat_x3,8,D,C,0,0.012749030812493345,5, The summer solstice in
+openbookqa,repeat_x3,9,B,A,0,0.012749030812493345,5, A: A: A
+openbookqa,repeat_x3,10,C,A,0,0.012749030812493345,5, it is easy for humans
+openbookqa,repeat_x3,11,B,B,1,0.012749030812493345,5, fruit (B): liquid
+openbookqa,repeat_x3,12,C,A,0,0.012749030812493345,5, (A) An eagle
+openbookqa,repeat_x3,13,A,B,0,0.012749030812493345,5, B: C: D
+openbookqa,repeat_x3,14,C,A,0,0.012749030812493345,5, A positive effect of burning
+openbookqa,repeat_x3,15,D,B,0,0.012749030812493345,5, (B) Gas costs
+openbookqa,repeat_x3,16,C,C,1,0.012975255625001125,5," C
+Explain how"
+openbookqa,repeat_x3,17,C,A,0,0.012975255625001125,5," (A)
+(B):"
+openbookqa,repeat_x3,18,A,C,0,0.012975255625001125,5, We can use the following
+openbookqa,repeat_x3,19,B,A,0,0.012975255625001125,5, rat (B) moth
+openbookqa,repeat_x3,20,A,A,1,0.012975255625001125,5, We were going on a
+openbookqa,repeat_x3,21,A,B,0,0.012975255625001125,5, B: C: D
+openbookqa,repeat_x3,22,A,A,1,0.012975255625001125,5, keeping warm B: flying
+openbookqa,repeat_x3,23,B,B,1,0.012975255625001125,5, (B) Lower Life
+openbookqa,repeat_x3,24,B,A,0,0.012975255625001125,5, Shining a light through
+openbookqa,repeat_x3,25,B,,0,0.012975255625001125,5, Its snout is the
+openbookqa,repeat_x3,26,D,A,0,0.012975255625001125,5, A. a wheel with
+openbookqa,repeat_x3,27,A,C,0,0.012975255625001125,5, the circulatory system (
+openbookqa,repeat_x3,28,D,A,0,0.012975255625001125,5, Q: A: B
+openbookqa,repeat_x3,29,B,,0,0.012975255625001125,5," When it's flying,"
+openbookqa,repeat_x3,30,C,A,0,0.012975255625001125,5," To grow plants require
+"
+openbookqa,repeat_x3,31,D,A,0,0.012975255625001125,5," (A)
+The answer"
+openbookqa,repeat_x3,32,B,A,0,0.012414945437505764,5," (A)
+
+Q:"
+openbookqa,repeat_x3,33,A,A,1,0.012414945437505764,5," (A)
+B:"
+openbookqa,repeat_x3,34,B,C,0,0.012414945437505764,5," (C)
+Answer:"
+openbookqa,repeat_x3,35,A,B,0,0.012414945437505764,5, B: C: A
+openbookqa,repeat_x3,36,A,A,1,0.012414945437505764,5, The answer is (A
+openbookqa,repeat_x3,37,D,A,0,0.012414945437505764,5," (A)
+Answer the"
+openbookqa,repeat_x3,38,D,D,1,0.012414945437505764,5, They studied the soil by
+openbookqa,repeat_x3,39,A,A,1,0.012414945437505764,5, A: A: A
+openbookqa,repeat_x3,40,D,B,0,0.012414945437505764,5, B: C: D
+openbookqa,repeat_x3,41,D,A,0,0.012414945437505764,5, The hard shell. B
+openbookqa,repeat_x3,42,A,A,1,0.012414945437505764,5," (A)
+B:"
+openbookqa,repeat_x3,43,D,A,0,0.012414945437505764,5, A womb is the natural
+openbookqa,repeat_x3,44,A,A,1,0.012414945437505764,5," (A)
+Answer:"
+openbookqa,repeat_x3,45,A,D,0,0.012414945437505764,5, someone would turn up the
+openbookqa,repeat_x3,46,A,C,0,0.012414945437505764,5," (C)
+Rationale"
+openbookqa,repeat_x3,47,A,A,1,0.012414945437505764,5, A balloon is filled with
+openbookqa,repeat_x3,48,B,B,1,0.08844482400002107,5," B
+Explain:
+"
+openbookqa,repeat_x3,49,C,A,0,0.08844482400002107,5," when the eggs hatch,"

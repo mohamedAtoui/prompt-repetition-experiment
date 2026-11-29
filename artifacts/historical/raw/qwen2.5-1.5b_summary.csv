@@ -1,0 +1,9 @@
+model,benchmark,variant,accuracy,n_samples
+qwen2.5-1.5b,arc_challenge,baseline,0.22,50
+qwen2.5-1.5b,arc_challenge,repeat_x2,0.4,50
+qwen2.5-1.5b,arc_challenge,repeat_x3,0.44,50
+qwen2.5-1.5b,arc_challenge,options_first,0.26,50
+qwen2.5-1.5b,openbookqa,baseline,0.32,50
+qwen2.5-1.5b,openbookqa,repeat_x2,0.36,50
+qwen2.5-1.5b,openbookqa,repeat_x3,0.3,50
+qwen2.5-1.5b,openbookqa,options_first,0.28,50

@@ -1,0 +1,60 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+openbookqa,options_first,0,B,D,0,0.011210924187501803,5, D
+openbookqa,options_first,1,A,,0,0.011210924187501803,5, The sun. Q:
+openbookqa,options_first,2,C,A,0,0.011210924187501803,5, A: A: A
+openbookqa,options_first,3,C,A,0,0.011210924187501803,5, The roots of the oak
+openbookqa,options_first,4,C,A,0,0.011210924187501803,5, An electric car is an
+openbookqa,options_first,5,C,A,0,0.011210924187501803,5," The temperature.
+B:"
+openbookqa,options_first,6,C,A,0,0.011210924187501803,5, an electric car is running
+openbookqa,options_first,7,B,D,0,0.011210924187501803,5, Q: The middle of
+openbookqa,options_first,8,D,C,0,0.011210924187501803,5," The winter solstice.
+"
+openbookqa,options_first,9,B,,0,0.011210924187501803,5, : : : : :
+openbookqa,options_first,10,C,A,0,0.011210924187501803,5," A town.
+B:"
+openbookqa,options_first,11,B,C,0,0.011210924187501803,5, C. 1.
+openbookqa,options_first,12,C,A,0,0.011210924187501803,5, A: A: A
+openbookqa,options_first,13,A,C,0,0.011210924187501803,5, The chance of a wildfire
+openbookqa,options_first,14,C,A,0,0.011210924187501803,5, The negative effects of burning
+openbookqa,options_first,15,D,A,0,0.011210924187501803,5," As gasoline costs rise,"
+openbookqa,options_first,16,C,C,1,0.011126295874994696,5, C
+openbookqa,options_first,17,C,A,0,0.011126295874994696,5, Q: A Mola
+openbookqa,options_first,18,A,A,1,0.011126295874994696,5, A: A: A
+openbookqa,options_first,19,B,A,0,0.011126295874994696,5, An animal that only eats
+openbookqa,options_first,20,A,A,1,0.011126295874994696,5, The temperature of the air
+openbookqa,options_first,21,A,A,1,0.011126295874994696,5, A: A: A
+openbookqa,options_first,22,A,A,1,0.011126295874994696,5, Feathers are used to
+openbookqa,options_first,23,B,A,0,0.011126295874994696,5, Overpopulation can lead to
+openbookqa,options_first,24,B,B,1,0.011126295874994696,5," I'm sorry, but"
+openbookqa,options_first,25,B,A,0,0.011126295874994696,5," The jaw.
+You can"
+openbookqa,options_first,26,D,C,0,0.011126295874994696,5, which of these would stop
+openbookqa,options_first,27,A,A,1,0.011126295874994696,5, A: A: A
+openbookqa,options_first,28,D,A,0,0.011126295874994696,5, The same as the sun
+openbookqa,options_first,29,B,A,0,0.011126295874994696,5, The plane is not in
+openbookqa,options_first,30,C,A,0,0.011126295874994696,5," To grow plants require
+"
+openbookqa,options_first,31,D,B,0,0.011126295874994696,5, The best way to guess
+openbookqa,options_first,32,B,A,0,0.010929303125003287,5," What animal eats plants?
+"
+openbookqa,options_first,33,A,C,0,0.010929303125003287,5, Which of these is a
+openbookqa,options_first,34,B,A,0,0.010929303125003287,5, What explains the characteristic lunar
+openbookqa,options_first,35,A,A,1,0.010929303125003287,5," Tadpoles,"
+openbookqa,options_first,36,A,A,1,0.010929303125003287,5, The fastest-moving molecules are
+openbookqa,options_first,37,D,A,0,0.010929303125003287,5, Q: What is used
+openbookqa,options_first,38,D,D,1,0.010929303125003287,5, They used the soil by
+openbookqa,options_first,39,A,A,1,0.010929303125003287,5, A: A: A
+openbookqa,options_first,40,D,B,0,0.010929303125003287,5, B: C: D
+openbookqa,options_first,41,D,A,0,0.010929303125003287,5, The answer to the question
+openbookqa,options_first,42,A,C,0,0.010929303125003287,5, Which of these situations is
+openbookqa,options_first,43,D,A,0,0.010929303125003287,5," Human reproduction requires
+A"
+openbookqa,options_first,44,A,A,1,0.010929303125003287,5, Are Used Only For Babies
+openbookqa,options_first,45,A,B,0,0.010929303125003287,5, The best way to melt
+openbookqa,options_first,46,A,A,1,0.010929303125003287,5, When the temperature of a
+openbookqa,options_first,47,A,A,1,0.010929303125003287,5, A balloon is filled with
+openbookqa,options_first,48,B,C,0,0.08673072450000063,5," (C), the Mediterranean"
+openbookqa,options_first,49,C,B,0,0.08673072450000063,5," baby birds
+
+This is"
