@@ -1,0 +1,79 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+openbookqa,repeat_x2,0,B,B,1,0.01206066162500008,5," B
+Explain:
+
+"
+openbookqa,repeat_x2,1,A,A,1,0.01206066162500008,5," (A)
+B:"
+openbookqa,repeat_x2,2,C,A,0,0.01206066162500008,5," Lions eat
+(B)"
+openbookqa,repeat_x2,3,C,C,1,0.01206066162500008,5, The correct answer is (
+openbookqa,repeat_x2,4,C,A,0,0.01206066162500008,5, A: A: A
+openbookqa,repeat_x2,5,C,A,0,0.01206066162500008,5, A. A. A
+openbookqa,repeat_x2,6,C,A,0,0.01206066162500008,5, an electric car contains a
+openbookqa,repeat_x2,7,B,A,0,0.01206066162500008,5, moons gravity (B)
+openbookqa,repeat_x2,8,D,C,0,0.01206066162500008,5, The summer solstice in
+openbookqa,repeat_x2,9,B,A,0,0.01206066162500008,5, A: A: A
+openbookqa,repeat_x2,10,C,A,0,0.01206066162500008,5, it is not easy for
+openbookqa,repeat_x2,11,B,B,1,0.01206066162500008,5, fruit (B) liquid
+openbookqa,repeat_x2,12,C,A,0,0.01206066162500008,5, The answer is (D
+openbookqa,repeat_x2,13,A,A,1,0.01206066162500008,5, parched foliage (B
+openbookqa,repeat_x2,14,C,A,0,0.01206066162500008,5, A positive effect of burning
+openbookqa,repeat_x2,15,D,B,0,0.01206066162500008,5," (B)
+B:"
+openbookqa,repeat_x2,16,C,C,1,0.011186896562499271,5," C
+Explain how"
+openbookqa,repeat_x2,17,C,A,0,0.011186896562499271,5," (A)
+(B)"
+openbookqa,repeat_x2,18,A,C,0,0.011186896562499271,5, We can use the following
+openbookqa,repeat_x2,19,B,A,0,0.011186896562499271,5, rat (B) moth
+openbookqa,repeat_x2,20,A,A,1,0.011186896562499271,5, We had a lot of
+openbookqa,repeat_x2,21,A,A,1,0.011186896562499271,5, A: A: A
+openbookqa,repeat_x2,22,A,A,1,0.011186896562499271,5, What can feathers on S
+openbookqa,repeat_x2,23,B,A,0,0.011186896562499271,5," Overpopulation can cause
+"
+openbookqa,repeat_x2,24,B,A,0,0.011186896562499271,5, Shining a light through
+openbookqa,repeat_x2,25,B,,0,0.011186896562499271,5, Its snout is the
+openbookqa,repeat_x2,26,D,A,0,0.011186896562499271,5," (A)
+Answer:"
+openbookqa,repeat_x2,27,A,D,0,0.011186896562499271,5, the digestive system (B
+openbookqa,repeat_x2,28,D,A,0,0.011186896562499271,5, A. A. A
+openbookqa,repeat_x2,29,B,,0,0.011186896562499271,5," When it's flying,"
+openbookqa,repeat_x2,30,C,A,0,0.011186896562499271,5," To grow plants require
+"
+openbookqa,repeat_x2,31,D,A,0,0.011186896562499271,5," (A)
+You are"
+openbookqa,repeat_x2,32,B,A,0,0.011495151375001456,5," (A)
+Q:"
+openbookqa,repeat_x2,33,A,A,1,0.011495151375001456,5," (A)
+B:"
+openbookqa,repeat_x2,34,B,C,0,0.011495151375001456,5," (C)
+Explanation:
+"
+openbookqa,repeat_x2,35,A,A,1,0.011495151375001456,5, A: A: A
+openbookqa,repeat_x2,36,A,A,1,0.011495151375001456,5," (A)
+You are"
+openbookqa,repeat_x2,37,D,A,0,0.011495151375001456,5," (A)
+Q:"
+openbookqa,repeat_x2,38,D,D,1,0.011495151375001456,5, They studied the soil by
+openbookqa,repeat_x2,39,A,A,1,0.011495151375001456,5, A refrigerator (B)
+openbookqa,repeat_x2,40,D,B,0,0.011495151375001456,5, B: A: D
+openbookqa,repeat_x2,41,D,A,0,0.011495151375001456,5," The hard shell.
+
+Q"
+openbookqa,repeat_x2,42,A,A,1,0.011495151375001456,5," (A)
+B:"
+openbookqa,repeat_x2,43,D,A,0,0.011495151375001456,5," Human reproduction requires
+(A"
+openbookqa,repeat_x2,44,A,A,1,0.011495151375001456,5," (A)
+Answer:"
+openbookqa,repeat_x2,45,A,D,0,0.011495151375001456,5, someone would turn on the
+openbookqa,repeat_x2,46,A,C,0,0.011495151375001456,5," (C)
+The answer"
+openbookqa,repeat_x2,47,A,A,1,0.011495151375001456,5," (A)
+
+The answer"
+openbookqa,repeat_x2,48,B,B,1,0.08630555000002005,5," B
+Explain:
+"
+openbookqa,repeat_x2,49,C,A,0,0.08630555000002005,5," when the eggs hatch,"

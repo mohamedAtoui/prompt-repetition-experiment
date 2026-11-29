@@ -1,0 +1,73 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+openbookqa,baseline,0,B,D,0,0.011276587000004668,5, We refer to Wikipedia articles
+openbookqa,baseline,1,A,A,1,0.011276587000004668,5," (A)
+B:"
+openbookqa,baseline,2,C,B,0,0.011276587000004668,5, 100 B
+openbookqa,baseline,3,C,A,0,0.011276587000004668,5," (A), (B"
+openbookqa,baseline,4,C,A,0,0.011276587000004668,5, A: B: A
+openbookqa,baseline,5,C,B,0,0.011276587000004668,5, B: A: A
+openbookqa,baseline,6,C,B,0,0.011276587000004668,5, 1 B: 
+openbookqa,baseline,7,B,A,0,0.011276587000004668,5, A: A: B
+openbookqa,baseline,8,D,B,0,0.011276587000004668,5, 1 B: 
+openbookqa,baseline,9,B,A,0,0.011276587000004668,5, A: A: A
+openbookqa,baseline,10,C,B,0,0.011276587000004668,5, 10 B:
+openbookqa,baseline,11,B,B,1,0.011276587000004668,5, fruit (B) liquid
+openbookqa,baseline,12,C,,0,0.011276587000004668,5," 10
+
+The"
+openbookqa,baseline,13,A,B,0,0.011276587000004668,5, B C D E F
+openbookqa,baseline,14,C,A,0,0.011276587000004668,5, an increase in air pollution
+openbookqa,baseline,15,D,A,0,0.011276587000004668,5," (A)
+B:"
+openbookqa,baseline,16,C,C,1,0.01124694868749998,5," (C)
+You are"
+openbookqa,baseline,17,C,,0,0.01124694868749998,5, 100.
+openbookqa,baseline,18,A,A,1,0.01124694868749998,5," A
+
+The answer is"
+openbookqa,baseline,19,B,A,0,0.01124694868749998,5, rat (B) moth
+openbookqa,baseline,20,A,B,0,0.01124694868749998,5, 10 B:
+openbookqa,baseline,21,A,A,1,0.01124694868749998,5, gasoline (B) air
+openbookqa,baseline,22,A,A,1,0.01124694868749998,5, keeping warm (B)
+openbookqa,baseline,23,B,A,0,0.01124694868749998,5, More fresh water for people
+openbookqa,baseline,24,B,A,0,0.01124694868749998,5, make a lot of money
+openbookqa,baseline,25,B,B,1,0.01124694868749998,5," (B)
+The answer"
+openbookqa,baseline,26,D,A,0,0.01124694868749998,5, A B: B C
+openbookqa,baseline,27,A,C,0,0.01124694868749998,5," central nervous system
+A"
+openbookqa,baseline,28,D,A,0,0.01124694868749998,5, looking A: looking A
+openbookqa,baseline,29,B,A,0,0.01124694868749998,5, (A) wings (
+openbookqa,baseline,30,C,A,0,0.01124694868749998,5, acid rain (B)
+openbookqa,baseline,31,D,A,0,0.01124694868749998,5," (A)
+B:"
+openbookqa,baseline,32,B,A,0,0.012040141500001766,5," (A)
+(B)
+"
+openbookqa,baseline,33,A,C,0,0.012040141500001766,5, The ice caps will completely
+openbookqa,baseline,34,B,A,0,0.012040141500001766,5," (A)
+The answer"
+openbookqa,baseline,35,A,A,1,0.012040141500001766,5, A A A A A
+openbookqa,baseline,36,A,D,0,0.012040141500001766,5, We refer to Wikipedia articles
+openbookqa,baseline,37,D,D,1,0.012040141500001766,5," D
+
+The answer to"
+openbookqa,baseline,38,D,,0,0.012040141500001766,5, 1. 2
+openbookqa,baseline,39,A,A,1,0.012040141500001766,5, A (B) B
+openbookqa,baseline,40,D,D,1,0.012040141500001766,5," used more times
+A"
+openbookqa,baseline,41,D,B,0,0.012040141500001766,5, Mother (B) F
+openbookqa,baseline,42,A,A,1,0.012040141500001766,5, plastic bags floating in the
+openbookqa,baseline,43,D,A,0,0.012040141500001766,5, A: A: A
+openbookqa,baseline,44,A,A,1,0.012040141500001766,5," (A)
+B:"
+openbookqa,baseline,45,A,D,0,0.012040141500001766,5, someone would turn on the
+openbookqa,baseline,46,A,A,1,0.012040141500001766,5," A
+B: B"
+openbookqa,baseline,47,A,A,1,0.012040141500001766,5," (A). Expand
+
+"
+openbookqa,baseline,48,B,B,1,0.08837154550002424,5," B
+
+We refer to"
+openbookqa,baseline,49,C,D,0,0.08837154550002424,5, killed B: hurt C

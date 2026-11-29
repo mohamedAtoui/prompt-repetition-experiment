@@ -1,0 +1,61 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+arc_challenge,baseline,0,C,B,0,0.011573876999996457,5," 1, B:"
+arc_challenge,baseline,1,B,A,0,0.011573876999996457,5," The answer is B.
+"
+arc_challenge,baseline,2,C,C,1,0.011573876999996457,5, Chlorophyll in the
+arc_challenge,baseline,3,D,C,0,0.011573876999996457,5," (C)
+The scientist"
+arc_challenge,baseline,4,D,D,1,0.011573876999996457,5, We refer to Wikipedia articles
+arc_challenge,baseline,5,B,D,0,0.011573876999996457,5," (D)
+The key"
+arc_challenge,baseline,6,C,C,1,0.011573876999996457,5," (C)
+The answer"
+arc_challenge,baseline,7,C,A,0,0.011573876999996457,5, There was once more water
+arc_challenge,baseline,8,B,B,1,0.011573876999996457,5, 10% B
+arc_challenge,baseline,9,A,A,1,0.011573876999996457,5, the atom B: the
+arc_challenge,baseline,10,B,A,0,0.011573876999996457,5," (A), (B"
+arc_challenge,baseline,11,A,C,0,0.011573876999996457,5, The Sun influences the formation
+arc_challenge,baseline,12,C,,0,0.011573876999996457,5, 32° F
+arc_challenge,baseline,13,C,B,0,0.011573876999996457,5," 1, B:"
+arc_challenge,baseline,14,C,,0,0.011573876999996457,5, 1.25
+arc_challenge,baseline,15,A,D,0,0.011573876999996457,5, 0 degrees Celsius (
+arc_challenge,baseline,16,C,C,1,0.011242956250001157,5, Exclude Research on Teeth or
+arc_challenge,baseline,17,B,C,0,0.011242956250001157,5, From the ice to the
+arc_challenge,baseline,18,A,A,1,0.011242956250001157,5, (A) the price
+arc_challenge,baseline,19,C,D,0,0.011242956250001157,5, The discovery of the atom
+arc_challenge,baseline,20,B,B,1,0.011242956250001157,5, The lysosome breaks down
+arc_challenge,baseline,21,B,D,0,0.011242956250001157,5, We refer to Wikipedia articles
+arc_challenge,baseline,22,A,C,0,0.011242956250001157,5, Penguins can live in climates
+arc_challenge,baseline,23,C,,0,0.011242956250001157,5, 43°F.
+arc_challenge,baseline,24,B,A,0,0.011242956250001157,5, gas. (B)
+arc_challenge,baseline,25,D,C,0,0.011242956250001157,5, It condensed. B:
+arc_challenge,baseline,26,B,A,0,0.011242956250001157,5, It is a constant climate
+arc_challenge,baseline,27,B,A,0,0.011242956250001157,5," (A)
+B:"
+arc_challenge,baseline,28,C,A,0,0.011242956250001157,5, Plankton are colorful
+arc_challenge,baseline,29,B,A,0,0.011242956250001157,5, A; B: C
+arc_challenge,baseline,30,D,B,0,0.011242956250001157,5," B, C and D"
+arc_challenge,baseline,31,C,A,0,0.011242956250001157,5," (A)
+B:"
+arc_challenge,baseline,32,A,A,1,0.011673848374996965,5, Air is a mixture of
+arc_challenge,baseline,33,C,,0,0.011673848374996965,5, The first step in solving
+arc_challenge,baseline,34,A,B,0,0.011673848374996965,5, sunrise (B) equ
+arc_challenge,baseline,35,A,D,0,0.011673848374996965,5, We refer to Wikipedia articles
+arc_challenge,baseline,36,B,D,0,0.011673848374996965,5, The sun would be enormous
+arc_challenge,baseline,37,B,A,0,0.011673848374996965,5, The gas planets are closer
+arc_challenge,baseline,38,C,C,1,0.011673848374996965,5, to change oxygen into carbon
+arc_challenge,baseline,39,B,A,0,0.011673848374996965,5," A
+B: B"
+arc_challenge,baseline,40,C,A,0,0.011673848374996965,5, A: A: B
+arc_challenge,baseline,41,A,A,1,0.011673848374996965,5, (A). (B
+arc_challenge,baseline,42,C,B,0,0.011673848374996965,5, 13 (B
+arc_challenge,baseline,43,D,B,0,0.011673848374996965,5, 105 B
+arc_challenge,baseline,44,2,C,0,0.011673848374996965,5, Kinetic energy decreases and
+arc_challenge,baseline,45,B,A,0,0.011673848374996965,5, A: A: A
+arc_challenge,baseline,46,C,B,0,0.011673848374996965,5," 1, B:"
+arc_challenge,baseline,47,C,A,0,0.011673848374996965,5," (A)
+B:"
+arc_challenge,baseline,48,C,A,0,0.08637005949998411,5, A: A: A
+arc_challenge,baseline,49,A,D,0,0.08637005949998411,5," (D)
+
+The answer"

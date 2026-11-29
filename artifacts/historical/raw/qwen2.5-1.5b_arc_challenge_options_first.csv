@@ -1,0 +1,53 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+arc_challenge,options_first,0,C,A,0,0.011214718624998454,5, The planet's orbit will
+arc_challenge,options_first,1,B,B,1,0.011214718624998454,5, Building design is the response
+arc_challenge,options_first,2,C,D,0,0.011214718624998454,5, The end of the process
+arc_challenge,options_first,3,D,C,0,0.011214718624998454,5, When the physicist increases the
+arc_challenge,options_first,4,D,A,0,0.011214718624998454,5, The answer is (C
+arc_challenge,options_first,5,B,A,0,0.011214718624998454,5, (A). A non
+arc_challenge,options_first,6,C,A,0,0.011214718624998454,5, The most likely reason for
+arc_challenge,options_first,7,C,A,0,0.011214718624998454,5, The area was once grass
+arc_challenge,options_first,8,B,A,0,0.011214718624998454,5, The farmers grouped together and
+arc_challenge,options_first,9,A,A,1,0.011214718624998454,5, The smallest unit of copper
+arc_challenge,options_first,10,B,C,0,0.011214718624998454,5, The most common feature that
+arc_challenge,options_first,11,A,A,1,0.011214718624998454,5, The Sun heats up the
+arc_challenge,options_first,12,C,A,0,0.011214718624998454,5, The morning temperature in a
+arc_challenge,options_first,13,C,A,0,0.011214718624998454,5, (A). (B
+arc_challenge,options_first,14,C,A,0,0.011214718624998454,5, The most abundant greenhouse gas
+arc_challenge,options_first,15,A,A,1,0.011214718624998454,5, Water freezes at -4
+arc_challenge,options_first,16,C,A,0,0.012905119187500702,5, Fossils are not
+arc_challenge,options_first,17,B,C,0,0.012905119187500702,5, From the ice to the
+arc_challenge,options_first,18,A,A,1,0.012905119187500702,5, A: A: A
+arc_challenge,options_first,19,C,D,0,0.012905119187500702,5, The development of the microscope
+arc_challenge,options_first,20,B,C,0,0.012905119187500702,5, Cells take in food for
+arc_challenge,options_first,21,B,A,0,0.012905119187500702,5, (A).
+arc_challenge,options_first,22,A,A,1,0.012905119187500702,5, (A) Penguins are
+arc_challenge,options_first,23,C,B,0,0.012905119187500702,5, B: C: D
+arc_challenge,options_first,24,B,A,0,0.012905119187500702,5," Snow, rain, hail"
+arc_challenge,options_first,25,D,A,0,0.012905119187500702,5," It evaporated.
+B"
+arc_challenge,options_first,26,B,A,0,0.012905119187500702,5, The flash flood warning indicates
+arc_challenge,options_first,27,B,C,0,0.012905119187500702,5, The correct answer is C
+arc_challenge,options_first,28,C,A,0,0.012905119187500702,5, Tiny organisms called plankton
+arc_challenge,options_first,29,B,C,0,0.012905119187500702,5, Which statement best explains why
+arc_challenge,options_first,30,D,C,0,0.012905119187500702,5," Most likely, they can"
+arc_challenge,options_first,31,C,A,0,0.012905119187500702,5, The ability of water to
+arc_challenge,options_first,32,A,A,1,0.011227360562493516,5, A: A: A
+arc_challenge,options_first,33,C,C,1,0.011227360562493516,5, Which statement describes the same
+arc_challenge,options_first,34,A,C,0,0.011227360562493516,5, Which natural event which natural
+arc_challenge,options_first,35,A,A,1,0.011227360562493516,5, If equal crust densities are
+arc_challenge,options_first,36,B,C,0,0.011227360562493516,5," (C)
+Explain"
+arc_challenge,options_first,37,B,C,0,0.011227360562493516,5, Which statement is true about
+arc_challenge,options_first,38,C,C,1,0.011227360562493516,5, to convert energy from sunlight
+arc_challenge,options_first,39,B,A,0,0.011227360562493516,5, The primary difference between hydraulic
+arc_challenge,options_first,40,C,A,0,0.011227360562493516,5, In the spring and early
+arc_challenge,options_first,41,A,C,0,0.011227360562493516,5, Which event occurs once per
+arc_challenge,options_first,42,C,A,0,0.011227360562493516,5, What is the mass of
+arc_challenge,options_first,43,D,D,1,0.011227360562493516,5, The speed of a sound
+arc_challenge,options_first,44,2,C,0,0.011227360562493516,5, The energy of the child
+arc_challenge,options_first,45,B,B,1,0.011227360562493516,5, The best way to separate
+arc_challenge,options_first,46,C,A,0,0.011227360562493516,5, A: A: A
+arc_challenge,options_first,47,C,C,1,0.011227360562493516,5, Which tool would be best
+arc_challenge,options_first,48,C,A,0,0.0883288459999676,5, A: A: A
+arc_challenge,options_first,49,A,D,0,0.0883288459999676,5," (D), because it"

@@ -1,0 +1,23 @@
+{
+  "source": "local ignored results/repeated directory",
+  "model_label": "qwen2.5-1.5b",
+  "model_revision": null,
+  "dataset_revisions": null,
+  "original_parser": "first A-D anywhere in response; superseded",
+  "files": {
+    "qwen2.5-1.5b_arc_challenge_baseline.csv": "016820a51397ff19a80ce1e0f06841b6d21a0ef9bc2297f33b251f040213833d",
+    "qwen2.5-1.5b_arc_challenge_options_first.csv": "53119e745b16c771a46e4077caa659dc27c1def14345f12c2acd8455f168ede7",
+    "qwen2.5-1.5b_arc_challenge_repeat_x2.csv": "82c7d6edfad57a6e093febf5909dee1783a66a295561c23aab0b53306712e3a1",
+    "qwen2.5-1.5b_arc_challenge_repeat_x3.csv": "88d1203524ed50c1cd5d661b30492b9051d8cfa7bda93aef5bcad069a116cab7",
+    "qwen2.5-1.5b_comparisons.csv": "de776f059ac6a50fb3f8e47d066e6aa1895a3975ca49b5e4abaee74657127b6e",
+    "qwen2.5-1.5b_nameindex_baseline.csv": "76916365147e7635da3b47677c4bb3e946ad59175ff9b4e31d84840a9b351ad4",
+    "qwen2.5-1.5b_nameindex_repeat_x2.csv": "5803375f6efaa953066f6ac96cd13cf2196cf905fb6d3463a77f24f44a9865c8",
+    "qwen2.5-1.5b_nameindex_repeat_x3.csv": "c68efef9511235f5bc6ea58e389f5c7a2dca7e87888aff2e0bf21c78ec5ad26b",
+    "qwen2.5-1.5b_nameindex_summary.csv": "8030e48013b5e31e11a52da117d252522f97a6811614097e072a1c5942a2638b",
+    "qwen2.5-1.5b_openbookqa_baseline.csv": "56d157237d577caa49d634b12779dd74b61b5c56ff28fb2b09efcb6934b399fb",
+    "qwen2.5-1.5b_openbookqa_options_first.csv": "adf40fc2f4d31f8ca8ab74435924b8abcf6ec3514b93cfa22013224601f5d231",
+    "qwen2.5-1.5b_openbookqa_repeat_x2.csv": "b1525708f6e9b76a9289d49f92b1f7f61ef5aa89af68576c26d5fb0a15d3da85",
+    "qwen2.5-1.5b_openbookqa_repeat_x3.csv": "b06a78bba0656fb3070f63e5873e5d0182eb345ab90d66a1873648d702c6366a",
+    "qwen2.5-1.5b_summary.csv": "b81ee52538283dc4a65979081ffcc02fec7d3641b4745b9e45fc1f509102744b"
+  }
+}

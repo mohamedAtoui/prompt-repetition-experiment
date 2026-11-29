@@ -1,0 +1,73 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+arc_challenge,repeat_x2,0,C,C,1,0.018652179999996576,5, The correct answer is (
+arc_challenge,repeat_x2,1,B,B,1,0.018652179999996576,5," B
+The answer is"
+arc_challenge,repeat_x2,2,C,C,1,0.018652179999996576,5, (C) Chloroph
+arc_challenge,repeat_x2,3,D,C,0,0.018652179999996576,5," C
+The answer is"
+arc_challenge,repeat_x2,4,D,C,0,0.018652179999996576,5," C
+Q: A"
+arc_challenge,repeat_x2,5,B,D,0,0.018652179999996576,5," (D)
+You are"
+arc_challenge,repeat_x2,6,C,A,0,0.018652179999996576,5, The most likely reason for
+arc_challenge,repeat_x2,7,C,C,1,0.018652179999996576,5, There were once more water
+arc_challenge,repeat_x2,8,B,A,0,0.018652179999996576,5," (A)
+The answer"
+arc_challenge,repeat_x2,9,A,A,1,0.018652179999996576,5," The atom, B:"
+arc_challenge,repeat_x2,10,B,A,0,0.018652179999996576,5," According to cell classification,"
+arc_challenge,repeat_x2,11,A,C,0,0.018652179999996576,5, The Sun influences the formation
+arc_challenge,repeat_x2,12,C,,0,0.018652179999996576,5, 32° F
+arc_challenge,repeat_x2,13,C,C,1,0.018652179999996576,5," (C)
+The answer"
+arc_challenge,repeat_x2,14,C,A,0,0.018652179999996576,5, The most abundant greenhouse gas
+arc_challenge,repeat_x2,15,A,A,1,0.018652179999996576,5, At which temperature does water
+arc_challenge,repeat_x2,16,C,C,1,0.013387271124997824,5, C
+arc_challenge,repeat_x2,17,B,C,0,0.013387271124997824,5, From the ice to the
+arc_challenge,repeat_x2,18,A,A,1,0.013387271124997824,5, (A) the price
+arc_challenge,repeat_x2,19,C,A,0,0.013387271124997824,5, (A) The discovery
+arc_challenge,repeat_x2,20,B,A,0,0.013387271124997824,5, The main role of lys
+arc_challenge,repeat_x2,21,B,B,1,0.013387271124997824,5," (B)
+The answer"
+arc_challenge,repeat_x2,22,A,C,0,0.013387271124997824,5, Which is a fact about
+arc_challenge,repeat_x2,23,C,C,1,0.013387271124997824,5, (C) 7
+arc_challenge,repeat_x2,24,B,A,0,0.013387271124997824,5, Gas. (B)
+arc_challenge,repeat_x2,25,D,C,0,0.013387271124997824,5," (C)
+Explanation:
+"
+arc_challenge,repeat_x2,26,B,C,0,0.013387271124997824,5, The correct answer is (
+arc_challenge,repeat_x2,27,B,C,0,0.013387271124997824,5," (C)
+You are"
+arc_challenge,repeat_x2,28,C,D,0,0.013387271124997824,5, (D) Plank
+arc_challenge,repeat_x2,29,B,B,1,0.013387271124997824,5," (B)
+Answer:"
+arc_challenge,repeat_x2,30,D,D,1,0.013387271124997824,5, Students are told by the
+arc_challenge,repeat_x2,31,C,A,0,0.013387271124997824,5, The ability to exist as
+arc_challenge,repeat_x2,32,A,A,1,0.011925271124994197,5," (A)
+B:"
+arc_challenge,repeat_x2,33,C,C,1,0.011925271124994197,5," C
+B: D"
+arc_challenge,repeat_x2,34,A,A,1,0.011925271124994197,5, The most frequent natural events
+arc_challenge,repeat_x2,35,A,D,0,0.011925271124994197,5, We refer to Wikipedia articles
+arc_challenge,repeat_x2,36,B,B,1,0.011925271124994197,5," (B)
+
+Q:"
+arc_challenge,repeat_x2,37,B,C,0,0.011925271124994197,5," (C)
+B:"
+arc_challenge,repeat_x2,38,C,A,0,0.011925271124994197,5, to allow the passage of
+arc_challenge,repeat_x2,39,B,A,0,0.011925271124994197,5," (A)
+Answer:"
+arc_challenge,repeat_x2,40,C,C,1,0.011925271124994197,5," completing its life cycle
+"
+arc_challenge,repeat_x2,41,A,C,0,0.011925271124994197,5," (C)
+B:"
+arc_challenge,repeat_x2,42,C,B,0,0.011925271124994197,5, 6 (B)
+arc_challenge,repeat_x2,43,D,A,0,0.011925271124994197,5, (A) the frequency
+arc_challenge,repeat_x2,44,2,C,0,0.011925271124994197,5, (2) Kinetic
+arc_challenge,repeat_x2,45,B,A,0,0.011925271124994197,5, A: A: A
+arc_challenge,repeat_x2,46,C,C,1,0.011925271124994197,5," (C)
+Answer:"
+arc_challenge,repeat_x2,47,C,C,1,0.011925271124994197,5," (C)
+The answer"
+arc_challenge,repeat_x2,48,C,D,0,0.09085003100000222,5, Q: To determine how
+arc_challenge,repeat_x2,49,A,D,0,0.09085003100000222,5," D
+Explain how"

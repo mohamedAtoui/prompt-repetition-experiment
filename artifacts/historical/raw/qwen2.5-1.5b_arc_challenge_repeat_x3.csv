@@ -1,0 +1,64 @@
+benchmark,variant,idx,gold,pred,correct,latency_s,output_tokens,raw_output
+arc_challenge,repeat_x3,0,C,C,1,0.01368639050000553,5, The most likely effect of
+arc_challenge,repeat_x3,1,B,B,1,0.01368639050000553,5," B, C, D"
+arc_challenge,repeat_x3,2,C,C,1,0.01368639050000553,5, Chlorophyll in the
+arc_challenge,repeat_x3,3,D,C,0,0.01368639050000553,5," C
+B: D"
+arc_challenge,repeat_x3,4,D,C,0,0.01368639050000553,5," C
+B: B"
+arc_challenge,repeat_x3,5,B,D,0,0.01368639050000553,5," (D)
+You are"
+arc_challenge,repeat_x3,6,C,D,0,0.01368639050000553,5, To determine which option best
+arc_challenge,repeat_x3,7,C,C,1,0.01368639050000553,5, There were once more water
+arc_challenge,repeat_x3,8,B,A,0,0.01368639050000553,5," (A)
+
+Q:"
+arc_challenge,repeat_x3,9,A,A,1,0.01368639050000553,5, The atom is a fundamental
+arc_challenge,repeat_x3,10,B,A,0,0.01368639050000553,5," According to cell classification,"
+arc_challenge,repeat_x3,11,A,C,0,0.01368639050000553,5, The Sun influences the formation
+arc_challenge,repeat_x3,12,C,B,0,0.01368639050000553,5, B: A: A
+arc_challenge,repeat_x3,13,C,C,1,0.01368639050000553,5," (C)
+The answer"
+arc_challenge,repeat_x3,14,C,D,0,0.01368639050000553,5," D. Carbon dioxide
+
+"
+arc_challenge,repeat_x3,15,A,D,0,0.01368639050000553,5, 0 degrees Celsius (
+arc_challenge,repeat_x3,16,C,C,1,0.014201067000001899,5, C) Analyze new
+arc_challenge,repeat_x3,17,B,C,0,0.014201067000001899,5, From the ice to the
+arc_challenge,repeat_x3,18,A,A,1,0.014201067000001899,5, The mills make boards that
+arc_challenge,repeat_x3,19,C,A,0,0.014201067000001899,5, (A) The discovery
+arc_challenge,repeat_x3,20,B,C,0,0.014201067000001899,5, cells take in food for
+arc_challenge,repeat_x3,21,B,B,1,0.014201067000001899,5, (B) 2
+arc_challenge,repeat_x3,22,A,A,1,0.014201067000001899,5," A
+B: B"
+arc_challenge,repeat_x3,23,C,C,1,0.014201067000001899,5, (C) 7
+arc_challenge,repeat_x3,24,B,A,0,0.014201067000001899,5, Gas. (B)
+arc_challenge,repeat_x3,25,D,C,0,0.014201067000001899,5, Scott filled a tray with
+arc_challenge,repeat_x3,26,B,C,0,0.014201067000001899,5, The correct answer is (
+arc_challenge,repeat_x3,27,B,A,0,0.014201067000001899,5," (A)
+Answer:"
+arc_challenge,repeat_x3,28,C,A,0,0.014201067000001899,5, Tiny organisms called plankton
+arc_challenge,repeat_x3,29,B,A,0,0.014201067000001899,5, (A) Wood is
+arc_challenge,repeat_x3,30,D,D,1,0.014201067000001899,5, The students most likely determine
+arc_challenge,repeat_x3,31,C,C,1,0.014201067000001899,5, The correct answer is (
+arc_challenge,repeat_x3,32,A,A,1,0.012868558499995686,5, Air is a mixture of
+arc_challenge,repeat_x3,33,C,C,1,0.012868558499995686,5, (C). B:
+arc_challenge,repeat_x3,34,A,A,1,0.012868558499995686,5, The most frequent natural events
+arc_challenge,repeat_x3,35,A,A,1,0.012868558499995686,5," (A)
+The answer"
+arc_challenge,repeat_x3,36,B,D,0,0.012868558499995686,5, The sun would be enormous
+arc_challenge,repeat_x3,37,B,A,0,0.012868558499995686,5, The gas planets are closer
+arc_challenge,repeat_x3,38,C,C,1,0.012868558499995686,5, to change oxygen into carbon
+arc_challenge,repeat_x3,39,B,C,0,0.012868558499995686,5, (C) Hydraulic systems
+arc_challenge,repeat_x3,40,C,C,1,0.012868558499995686,5," completing its life cycle
+"
+arc_challenge,repeat_x3,41,A,A,1,0.012868558499995686,5, (A) The Moon
+arc_challenge,repeat_x3,42,C,B,0,0.012868558499995686,5, 6 (B)
+arc_challenge,repeat_x3,43,D,D,1,0.012868558499995686,5, The speed of a sound
+arc_challenge,repeat_x3,44,2,C,0,0.012868558499995686,5, The correct answer is (
+arc_challenge,repeat_x3,45,B,B,1,0.012868558499995686,5, Q: The best way
+arc_challenge,repeat_x3,46,C,B,0,0.012868558499995686,5, The best piece of equipment
+arc_challenge,repeat_x3,47,C,A,0,0.012868558499995686,5, The answer is (D
+arc_challenge,repeat_x3,48,C,D,0,0.09524147199999788,5, To determine how closely related
+arc_challenge,repeat_x3,49,A,D,0,0.09524147199999788,5," (D)
+Explain"

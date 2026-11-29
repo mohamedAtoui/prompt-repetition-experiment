@@ -1,0 +1,4 @@
+model,benchmark,variant,accuracy,n_samples
+qwen2.5-1.5b,nameindex,baseline,0.02,150
+qwen2.5-1.5b,nameindex,repeat_x2,0.06666666666666667,150
+qwen2.5-1.5b,nameindex,repeat_x3,0.08,150
