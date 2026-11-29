@@ -26,22 +26,10 @@ if TYPE_CHECKING:
 
 # ── Answer extraction ────────────────────────────────────────────────────
 
-_LETTER_RE = re.compile(r"\(?([A-Da-d])\)?")
+from .answers import extract_mc_answer
+
 _NUMBER_RE = re.compile(r"####\s*([\d,]+(?:\.\d+)?)")
 _PLAIN_NUMBER_RE = re.compile(r"([\d,]+(?:\.\d+)?)")
-
-
-def extract_mc_answer(text: str) -> str:
-    """Extract a single letter answer (A-D) from generated text."""
-    text = text.strip()
-    if not text:
-        return ""
-    m = _LETTER_RE.search(text)
-    if m:
-        return m.group(1).upper()
-    # Fallback: first character
-    c = text[0].upper()
-    return c if c in "ABCD" else ""
 
 
 def extract_gsm8k_answer(text: str) -> str:
@@ -62,13 +50,13 @@ def extract_gsm8k_answer(text: str) -> str:
 
 # ── Dataset loading ──────────────────────────────────────────────────────
 
-def _load_benchmark(name: str, *, limit: int | None = None):
+def _load_benchmark(name: str, *, limit: int | None = None, revision: str | None = None):
     """Load a benchmark dataset, optionally truncated to *limit* samples."""
     cfg = BENCHMARKS[name]
     if cfg["subset"]:
-        ds = load_dataset(cfg["dataset"], cfg["subset"], split=cfg["split"])
+        ds = load_dataset(cfg["dataset"], cfg["subset"], split=cfg["split"], revision=revision)
     else:
-        ds = load_dataset(cfg["dataset"], split=cfg["split"])
+        ds = load_dataset(cfg["dataset"], split=cfg["split"], revision=revision)
     if limit:
         ds = ds.select(range(min(limit, len(ds))))
     return ds
@@ -207,6 +195,9 @@ def evaluate(
     limit: int | None = None,
     use_chat_template: bool = False,
     batch_size: int = 1,
+    dataset_revision: str | None = None,
+    model_revision: str | None = None,
+    manifest: dict | None = None,
 ) -> pd.DataFrame:
     """Run evaluation and return per-sample results as a DataFrame.
 
@@ -228,7 +219,17 @@ def evaluate(
         latency_s, output_tokens, raw_output
     """
     cfg = BENCHMARKS[benchmark]
-    ds = _load_benchmark(benchmark, limit=limit)
+    ds = _load_benchmark(benchmark, limit=None if manifest else limit, revision=dataset_revision)
+    if manifest is not None:
+        from .protocol import select_frozen
+        if manifest["model_revision"] != model_revision:
+            raise ValueError("manifest and loaded model revision differ")
+        actual_revision = getattr(getattr(model, "config", None), "_commit_hash", None)
+        if actual_revision and actual_revision != model_revision:
+            raise ValueError("loaded model configuration revision differs")
+        if manifest["dataset_revision"] != dataset_revision:
+            raise ValueError("manifest and loaded dataset revision differ")
+        ds = select_frozen(list(ds), manifest)
     iterator = _ITER_MAP[benchmark]
 
     # Collect all samples first so we can batch them
@@ -300,6 +301,12 @@ def evaluate(
             pbar.update(len(batch))
         pbar.close()
 
+    from .protocol import record_id
+    for row, item, sample in zip(rows, ds, samples):
+        row["example_id"] = record_id(dict(item))
+        row["input_tokens"] = len(tokenizer(sample[1])["input_ids"])
+        row["dataset_revision"] = dataset_revision
+        row["model_revision"] = model_revision
     return pd.DataFrame(rows)
 
 
